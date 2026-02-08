@@ -32,14 +32,14 @@ const TimelineNavigation = ({ currentStep, totalSteps, onNavigate }) => {
 const TimelineNavContainer = styled.div`
   position: sticky;
   top: 20px;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.95);
   border-radius: 15px;
   padding: 20px 30px;
   max-width: 800px;
   margin: 20px auto;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
   z-index: 100;
-  border: 2px solid #ffb6c1;
+  border: 2px solid #FF006E;
 
   @media (max-width: 768px) {
     padding: 15px 20px;
@@ -58,7 +58,7 @@ const ProgressContainer = styled.div`
 
 const ProgressBar = styled.div`
   height: 100%;
-  background: linear-gradient(90deg, #ff6b6b, #ee5a24);
+  background: linear-gradient(90deg, #3A86FF, #FF006E);
   border-radius: 10px;
   width: ${(props) => props.progress}%;
   transition: width 0.5s ease;
@@ -75,7 +75,7 @@ const Dot = styled.div`
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: ${(props) => (props.active ? '#ff6b6b' : '#ccc')};
+  background: ${(props) => (props.active ? '#FF006E' : '#3A86FF')};
   border: 2px solid ${(props) => (props.active ? '#fff' : 'transparent')};
   cursor: pointer;
   transition: all 0.3s ease;
@@ -85,7 +85,7 @@ const Dot = styled.div`
 
   &:hover {
     transform: scale(1.2);
-    background: #ff6b6b;
+    background: #FF006E;
   }
 `;
 
