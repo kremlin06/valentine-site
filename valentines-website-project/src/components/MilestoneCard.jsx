@@ -26,16 +26,16 @@ const MilestoneCard = ({ date, title, message, photoUrl }) => {
 export default MilestoneCard;
 
 const CardContainer = styled.div`
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 245, 247, 0.98);
   border-radius: 20px;
   padding: 40px;
   margin: 30px auto;
   max-width: 900px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  box-shadow:  0 10px 40px rgba(239, 71, 111, 0.3);
   animation: fadeInUp 0.8s ease-out;
   position: relative;
   overflow: hidden;
-  border: 2px solid #ffb6c1;
+  border: 3px solid #EF476F;
 
   @keyframes fadeInUp {
     from {
@@ -58,7 +58,7 @@ const DateBadge = styled.div`
   position: absolute;
   top: 20px;
   right: 20px;
-  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  background: linear-gradient(135deg, #3A86FF, #FF006E);
   color: white;
   padding: 10px 20px;
   border-radius: 25px;
@@ -73,7 +73,7 @@ const DateBadge = styled.div`
 `;
 
 const Title = styled.h2`
-  color: #333;
+  color: #1D3557;
   font-size: 32px;
   margin-bottom: 20px;
   text-align: center;
@@ -92,7 +92,7 @@ const Title = styled.h2`
     transform: translateX(-50%);
     width: 80px;
     height: 3px;
-    background: linear-gradient(90deg, #ff6b6b, #ee5a24);
+    background: linear-gradient(90deg, #3A86FF, #FF006E);
     border-radius: 3px;
   }
 
