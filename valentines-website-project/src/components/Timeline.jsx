@@ -66,7 +66,7 @@ const TimelineContainer = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #3A86FF 0%, #FF006E 100%);
   padding-top: 100px;
 
   @media (max-width: 768px) {
